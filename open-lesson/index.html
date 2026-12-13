@@ -68,9 +68,9 @@ main>h1{text-shadow:0 3px 18px #08172c80}
 .logo-practice [hidden]{display:none!important}.lp-mail{margin-top:1rem;padding:clamp(17px,4vw,34px);border:1px solid #62b4bd;border-radius:18px;background:radial-gradient(ellipse at 50% 20%,#194e5a,#102940 68%);text-align:center}.lp-mail h4{font-size:clamp(25px,5vw,39px);margin:.2rem 0 .5rem}.lp-mail p{margin:.3rem 0 1rem;color:#c4e5ed}.lp-mail button{min-height:46px;background:#166575;border:1px solid #86e7d7;color:#f0ffff}.lp-envelope{width:145px;margin:auto;animation:lp-arrive .62s ease-out both}.lp-envelope svg{width:100%;display:block}@keyframes lp-arrive{from{transform:translateY(-12px) rotate(-6deg);opacity:.3}to{transform:none;opacity:1}}@media(prefers-reduced-motion:reduce){.lp-envelope{animation:none}}.lp-mail{overflow:hidden}.lp-mail-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.lp-mail-actions .lp-listen{background:#15364e;color:#c6f3ee}.lp-mail-quote{max-width:550px;margin:.55rem auto 1rem!important}.lp-voice-status{font-size:.85rem;min-height:1em;margin:.5rem auto 0!important}.lp-envelope.lp-mail-arrived{animation:lp-mail-slide 1.05s cubic-bezier(.18,.75,.28,1) both}.lp-envelope:not(.lp-mail-arrived){animation:none}@keyframes lp-mail-slide{0%{transform:translate(105%,-46%) rotate(-24deg) scale(.68);opacity:0}65%{transform:translate(-7%,5%) rotate(7deg) scale(1.07);opacity:1}83%{transform:translate(3%,-3%) rotate(-3deg) scale(.99)}100%{transform:none;opacity:1}}@media(prefers-reduced-motion:reduce){.lp-envelope.lp-mail-arrived{animation:none}}
  .lesson-assess-grid{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;padding:0;margin:1rem 0}
 .lesson-assess-card{display:grid;justify-items:center;align-content:start;gap:.3rem;text-align:center;border:1px solid #4e6682;border-radius:16px;padding:1rem .65rem;background:#0c1b2f;color:#f2f8ff}
-.lesson-assess-card svg{width:clamp(54px,9vw,92px);height:auto;color:var(--badge-color)}
+.lesson-assess-card svg{width:clamp(64px,9vw,104px);height:auto;color:var(--badge-color);filter:drop-shadow(0 5px 6px #020710aa)}
 .lesson-assess-card strong{font-size:1.18rem;line-height:1.28}
-.lesson-assess-card p{margin:.15rem 0 0}
+.lesson-assess-card p{margin:.15rem 0 0}.lesson-assess-card .lesson-descriptor{font-size:.9rem;line-height:1.3;color:#c5d5e4}
 .lesson-assess-card:nth-child(1){--badge-color:#f9ce81}
 .lesson-assess-card:nth-child(2){--badge-color:#a8d5fc}
 .lesson-assess-card:nth-child(3){--badge-color:#a5efd2}
@@ -85,7 +85,7 @@ main>h1{text-shadow:0 3px 18px #08172c80}
 
 @media(min-width:850px){.lesson-wrapup-layout{grid-template-columns:minmax(0,1fr) clamp(200px,25%,280px)}}
 .lesson-homework h3,.lesson-homework p{margin:.3rem 0}
-@media(max-width:540px){.lesson-assess-grid{grid-template-columns:1fr;gap:.5rem}.lesson-assess-card{grid-template-columns:58px 1fr;justify-items:start;justify-content:start;text-align:left;gap:.12rem .75rem;padding:.65rem}.lesson-assess-card svg{grid-row:span 2;align-self:center;width:54px}}
+@media(max-width:540px){.lesson-assess-grid{grid-template-columns:1fr;gap:.5rem}.lesson-assess-card{grid-template-columns:58px 1fr;justify-items:start;justify-content:start;text-align:left;gap:.12rem .75rem;padding:.65rem}.lesson-assess-card svg{grid-row:span 3;align-self:center;width:54px}}
 .gallery-wa{display:inline-flex;padding:.62rem 1rem;border-radius:10px;background:#b5f5d1;color:#073421;font-weight:750;text-decoration:none}.gallery-wa:focus-visible{outline:3px solid #fff;outline-offset:3px}.lp-stage-layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(130px,24%,208px);gap:clamp(10px,3vw,24px);align-items:start}.lp-stage-main{min-width:0}.lp-avatar-rail{align-self:start;margin:1rem 0 0;text-align:center;display:grid;justify-items:center;gap:.4rem}.lp-avatar-rail video{display:block;width:100%;height:auto;aspect-ratio:360/388;background:transparent;object-fit:contain;filter:drop-shadow(0 8px 15px #060c17aa)}.lp-avatar-rail span{color:#9beee4;font-weight:750;font-size:.85rem}@media(max-width:730px){.lp-stage-layout{grid-template-columns:minmax(0,1fr)}.lp-avatar-rail{grid-row:1;width:110px;justify-self:end;margin:.5rem 0 -.5rem}.lp-avatar-rail span{font-size:.72rem}}.lp-letter-video{width:min(100%,420px);margin:0 auto 12px;border-radius:13px;overflow:hidden;background:#071527}.lp-letter-video video{display:block;width:100%;aspect-ratio:848/484;object-fit:contain}.lp-replay{min-height:46px}.lp-letter-video{position:relative;isolation:isolate;border:1px solid #5385a0!important;padding:0!important;background:#071527!important;cursor:pointer}.lp-letter-video:focus-visible{outline:3px solid #96f5e7;outline-offset:3px}.lp-letter-video:disabled{opacity:1;cursor:default}.lp-letter-video .lp-letter-open-clip{display:none;position:absolute;inset:0;background:#071527}.lp-letter-video.lp-playing-opening .lp-letter-open-clip{display:block}.lp-letter-open-still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}.lp-letter-video.lp-opening .lp-letter-open-still{animation:lp-open-glide 1.05s ease both}@keyframes lp-open-glide{0%{opacity:0;transform:translateY(8%) scale(.98)}25%{opacity:.88}55%,100%{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){.lp-letter-video.lp-opening .lp-letter-open-still{animation:none}}.logo-gallery{max-width:960px;margin:18px auto;padding:clamp(16px,4vw,30px)}.gallery-order{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:1rem auto}.gallery-team{min-width:0;text-align:center;padding:.6rem .25rem;border:1px solid #466c86;border-radius:14px;background:#122d44;color:#edfaff}.gallery-team .team-badge{width:clamp(44px,8vw,78px);margin:.2rem auto .4rem}.gallery-team strong{font-size:clamp(.75rem,2.3vw,1rem);overflow-wrap:anywhere}.gallery-questions li{margin:.5rem 0;line-height:1.4}</style><div class="page-ornament start" aria-hidden="true"></div><div class="page-ornament end" aria-hidden="true"></div><main><a href="https://indira1712-ai.github.io/informatika-sait/#directory">← Барлық бөлімдер</a><h1>AI DESIGN STUDIO</h1><div class="lesson-divider" aria-hidden="true"><span></span></div><p style="text-align:center">6-сынып · 27.01.2027 · Ашық сабақ</p><div id="stage"></div><nav><button id="prev">← Алдыңғы кезең</button><button id="next">Келесі кезең →</button></nav></main><script>
 const steps=['Амандасу','Цифрлық түгендеу – Өз брендіңді тап!','Үй тапсырмасына шолу','Ой қозғау – Логотипті таны!','Апта дәйексөзі','Қауіпсіздік ережесі','Жаңа тақырыпты ашу','Жаңа сабақтың мақсаты','Практикалық жұмыс','Логотиптер көрмесі','Сабақты бекіту','Рефлексия және бағалау'];
 let step=0;
@@ -462,19 +462,36 @@ function showLessonWrapup(stage,reflection){
    for(const text of ['Логотипке нақты промпт жазды.','Логотип тақырыпқа сай және кішірейткенде анық көрінеді.','Дизайн таңдауын немесе топқа қосқан өз үлесін түсіндірді.'])checks.append(el('li',text));
    criteria.append(el('summary','Бағалаудың 3 өлшемі'),checks);
    const levels=[
-     ['3','Бастадым','Үш өлшемнің біреуін орындадым.','M31 48a15 15 0 1 1 18 0c-2 2-3 4-3 6H34c0-2-1-4-3-6zm4 12h10m-8 6h6M40 13v5m-21 6 4 3m38-3-4 3'],
-     ['4','Жасадым','Үш өлшемнің екеуін орындадым.','M24 58l4-14 22-22a6 6 0 0 1 9 9L37 53l-13 5zm22-32 9 9m-27 9 9 9M25 65h31'],
-     ['5','Дәлелдедім','Үш өлшемнің үшеуін де орындадым.','M40 18l7 15 17 2-12 12 3 17-15-8-15 8 3-17-12-12 17-2z']
+     ['3','Бастадым','1 өлшем орындалды','Мысалы: промптта түс пен пішінді нақты жаздым.','#ffe2a2','#b76d36','#563016'],
+     ['4','Жасадым','2 өлшем орындалды','Мысалы: нақты промпт жаздым, логотипім кішірейткенде де анық.','#d2f1ff','#4d93c0','#214b71'],
+     ['5','Дәлелдедім','3 өлшем орындалды','Нақты промпт жаздым, анық логотип жасадым, дизайн таңдауымды түсіндірдім.','#cbffe5','#3eac88','#1d604d']
    ];
    const badges=el('ul','','lesson-assess-grid');
    const ns='http://www.w3.org/2000/svg';
-   for(const [score,name,desc,d] of levels){
+   function shape(tag,attrs,inside){
+     const n=document.createElementNS(ns,tag);
+     for(const [key,value] of Object.entries(attrs))n.setAttribute(key,value);
+     if(inside)n.textContent=inside;
+     return n;
+   }
+   for(const [score,name,desc,detail,shine,mid,depth] of levels){
      const card=el('li','','lesson-assess-card');
-     const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 80 80');svg.setAttribute('aria-hidden','true');
-     const bg=document.createElementNS(ns,'rect');for(const [k,v] of Object.entries({x:4,y:4,width:72,height:72,rx:20,fill:'currentColor','fill-opacity':.13,stroke:'currentColor','stroke-width':2}))bg.setAttribute(k,v);
-     const mark=document.createElementNS(ns,'path');for(const [k,v] of Object.entries({d,fill:'none',stroke:'currentColor','stroke-linecap':'round','stroke-linejoin':'round','stroke-width':3}))mark.setAttribute(k,v);
-     svg.append(bg,mark);
-     card.append(svg,el('strong',score+' · '+name),el('p',desc));badges.append(card);
+     const id='score-metal-'+score,plate='score-plate-'+score;
+     const svg=shape('svg',{viewBox:'0 0 96 96','aria-hidden':'true'});
+     const defs=shape('defs',{}),g=shape('linearGradient',{id,x1:'0',y1:'0',x2:'0',y2:'1'});
+     for(const [offset,color] of [['0%','#ffffff'],['23%',shine],['62%',shine],['100%',mid]])g.append(shape('stop',{offset,'stop-color':color}));
+     const pg=shape('linearGradient',{id:plate,x1:'0',y1:'0',x2:'0',y2:'1'});
+     pg.append(shape('stop',{offset:'0%','stop-color':depth}),shape('stop',{offset:'100%','stop-color':'#091323'}));
+     defs.append(g,pg);svg.append(defs);
+     svg.append(shape('rect',{x:7,y:8,width:82,height:82,rx:24,fill:'url(#'+plate+')',stroke:mid,'stroke-width':2}),
+       shape('rect',{x:12,y:13,width:72,height:72,rx:20,fill:'none',stroke:shine,'stroke-opacity':.42}),
+       shape('circle',{cx:48,cy:48,r:31,fill:'none',stroke:shine,'stroke-opacity':.22,'stroke-dasharray':'2 4'}));
+     for(const [x,y] of [[23,25],[73,25],[23,71],[73,71]])svg.append(shape('rect',{x:x-1.5,y:y-1.5,width:3,height:3,rx:.5,fill:shine,'fill-opacity':.55,transform:'rotate(45 '+x+' '+y+')'}));
+     const n={'text-anchor':'middle','font-family':'Arial Black, Arial, sans-serif','font-size':59,'font-weight':900,'paint-order':'stroke'};
+     svg.append(shape('text',{...n,x:49,y:72,fill:depth,stroke:'#020812','stroke-width':3},score),
+       shape('text',{...n,x:48,y:70,fill:mid,stroke:depth,'stroke-width':2.2},score),
+       shape('text',{...n,x:47,y:67,fill:'url(#'+id+')',stroke:shine,'stroke-width':.8},score));
+     card.append(svg,el('strong',score+' · '+name),el('p',desc),el('p',detail,'lesson-descriptor'));badges.append(card);
    }
    const task=el('aside','','lesson-homework');task.setAttribute('aria-label','Үй тапсырмасы');
    const taskTitle=el('div','','hw-intro'),emblem=el('span','','hw-emblem'),house=document.createElement('img');
