@@ -1,6 +1,6 @@
 <!doctype html><html lang="kk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Design Studio</title><style>*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#24345c,#080f23 70%);color:#fff;font:18px system-ui,sans-serif;min-height:100vh}main{max-width:1100px;margin:auto;padding:24px}a{color:#67e8f9}h1{color:#67e8f9;text-align:center;font-size:clamp(32px,5vw,64px)}h2{text-align:center}button,textarea{font:inherit}button{cursor:pointer;border:1px solid #4385a9;background:#172740;color:white;border-radius:14px;padding:14px}button:focus-visible{outline:3px solid cyan}button:disabled{cursor:default;opacity:1}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.student{min-height:110px;font-weight:bold;font-size:20px}.student span{display:block;font-size:32px;margin-bottom:8px}.panel{padding:20px;background:#172740;border-radius:18px;margin:16px 0}textarea{width:100%;min-height:180px;background:#0c172e;color:white;padding:12px;border-radius:10px}#result{text-align:center;font-size:28px;min-height:70px}nav{display:flex;justify-content:space-between;gap:10px;margin-top:20px}.scan{animation:scan .8s alternate infinite}@keyframes scan{to{box-shadow:0 0 28px cyan}}@media(max-width:600px){.grid{grid-template-columns:1fr 1fr}.student{font-size:16px}}
 .greeting{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(16px,4vw,48px)}
-.greeting video{display:block;width:100%;max-width:400px;margin:auto;border-radius:14px;background:#080f23}
+.greeting video{display:block;width:100%;max-width:400px;margin:auto;border-radius:14px}
 .greeting h3{margin:0;color:#67e8f9;font-size:clamp(24px,4vw,44px);line-height:1.15}
 @media(max-width:600px){.greeting{grid-template-columns:1fr}.greeting h3{text-align:center;grid-row:1}}
 </style><main><a href="../#directory">← Барлық бөлімдер</a><h1>AI DESIGN STUDIO</h1><p style="text-align:center">6-сынып · 20.01.2027 · Ашық сабақ</p><div id="stage"></div><nav><button id="prev">← Алдыңғы кезең</button><button id="next">Келесі кезең →</button></nav></main><script>
@@ -8,7 +8,7 @@ const steps=['Амандасу','Цифрлық түгендеу – Өз бре
 const teams=[['EcoBala','🌿','#15803d'],['QazaqTech','🤖','#2563eb'],['NomadBook','📖','#9333ea']];let names=[],deck=[],done=new Set(),step=0,busy=false,run=0;const $=id=>document.getElementById(id);function shuffle(){deck=[0,0,0,1,1,1,2,2,2];for(let i=8;i>0;i--){let j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}}shuffle();function el(tag,txt,cls){let e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e}function render(){let s=$('stage');s.replaceChildren(el('h2',(step+1)+' / '+steps.length+' · '+steps[step]));$('prev').disabled=step===0;$('next').disabled=step===steps.length-1;if(step===0){
   const greeting=el('section','','panel greeting');
   const video=document.createElement('video');
-  video.src='./alash-ai-greeting.mp4';
+  video.src='./alash-ai-transparent.webm';
   video.controls=true;
   video.playsInline=true;
   video.preload='metadata';
