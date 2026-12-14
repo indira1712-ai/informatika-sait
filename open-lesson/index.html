@@ -98,12 +98,13 @@ const groups=[
 ];
 let roster=[], choice=[], checked=new Set(), last=-1, rosterDraft='', storageNotice='';
 const classListKey='indira-informatika-ai-design-studio-roster-v2';
-const starterClass=["Нағашыбай Айзере", "Өмірбай Наргиза", "Рашит Әлижан", "Русланұлы Асылан", "Сафарғали Көркем", "Серғали Асыл-Ұлан", "Серікбай Ақбота", "Таңатқан Ақерке", "Тұрған Нұрасыл"];
+const starterClass=Array.from({length:9},(_,i)=>'Оқушы '+(i+1));
 function readClassList(){
  try {
   const stored=localStorage.getItem(classListKey);
   if(stored===null)return starterClass.slice();
   const value=JSON.parse(stored);
+  if(Array.isArray(value)&&value.length===0)return [];
   return Array.isArray(value)&&value.length>=3&&value.length<=36&&value.every(x=>typeof x==='string'&&x.trim()) ? value : starterClass.slice();
  }catch{return starterClass.slice();}
 }
@@ -145,7 +146,7 @@ function showRegistry(s){
        if(new Set(a.map(x=>x.toLocaleLowerCase('kk-KZ').normalize('NFC'))).size!==a.length){err.textContent='Есімдер қайталанбасын. Аттас оқушыларға тегінің бас әрпін қосыңыз.';return;}
        saveClassList(a);startRegistry(a);
    },'regprimary'),control('9 оқушымен сынау',()=>startRegistry(example)));
-   intro.append(lab,t,row,err,el('small','Бұл жеке сабақ файлы. Тізім өзгерістері осы браузерде ғана сақталады. Сынақ тізімі сақталмайды.'));
+   intro.append(lab,t,row,err,el('small','Жария нұсқада оқушылар нөмірмен көрсетіледі. Енгізілген тізім тек осы браузерде сақталады.'));
    wrap.append(intro);s.append(wrap);return;
  }
  const header=el('div','','regbar');
